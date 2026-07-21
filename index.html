@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[YOUR NAME] | Linux Systems Administrator Portfolio</title>
+    <style>
+        :root {
+            --bg: #0d1117;
+            --surface: #161b22;
+            --surface-hover: #1f2937;
+            --border: #30363d;
+            --text: #e6edf3;
+            --muted: #8b949e;
+            --accent: #58a6ff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 40px;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            color: var(--accent);
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: var(--muted);
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            color: var(--accent);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            list-style: none;
+        }
+
+        .skills li {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 10px 16px;
+            border-radius: 999px;
+            transition: background 0.2s ease;
+        }
+
+        .skills li:hover {
+            background: var(--surface-hover);
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .project {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 24px;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .project:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
+        }
+
+        .project h3 {
+            margin-bottom: 12px;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            border-top: 1px solid var(--border);
+            padding-top: 30px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 640px) {
+            h1 {
+                font-size: 2.3rem;
+            }
+
+            .container {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>[YOUR NAME]</h1>
+        <div class="title">Linux Systems Administrator Trainee</div>
+        <p>
+            I am currently training as a Linux systems administrator, building practical
+            experience with Linux server administration, automation, networking,
+            virtualization, and system security. I enjoy learning by creating real
+            projects and improving my troubleshooting and infrastructure management skills.
+        </p>
+    </header>
+
+    <section>
+        <h2>Skills</h2>
+        <ul class="skills">
+            <li>Bash</li>
+            <li>systemd</li>
+            <li>Firewalls</li>
+            <li>Linux Permissions</li>
+            <li>Storage Management</li>
+            <li>Networking</li>
+            <li>APT</li>
+            <li>DNF</li>
+            <li>Cron</li>
+            <li>Git</li>
+            <li>Proxmox</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+
+        <div class="projects">
+
+            <div class="project">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    Designed and built this responsive portfolio using semantic HTML
+                    and modern CSS to showcase my Linux administration skills and
+                    technical projects.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Automated Backup Script with Cron</h3>
+                <p>
+                    Created a Bash backup solution that automatically archives important
+                    files and schedules recurring backups with cron for reliable,
+                    unattended operation.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Self-Hosted AI Server on Ubuntu</h3>
+                <p>
+                    Deployed and managed a self-hosted AI server on Ubuntu, configuring
+                    packages, networking, services, and system resources while gaining
+                    hands-on Linux administration experience.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 [YOUR NAME] &mdash; Linux Systems Administrator Portfolio
+    </footer>
+
+</div>
+
+</body>
+</html>
